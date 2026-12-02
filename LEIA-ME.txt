@@ -1,0 +1,22 @@
+NEXT BUSINESS FUTURE — AMBIENTE EMPRESARIAL
+
+Esta versão é destinada à empresa cliente que utiliza a plataforma NEXT BUSINESS FUTURE. Não existe painel de funcionários ou administração interna da NBF.
+
+Como usar:
+1. Extraia o arquivo ZIP.
+2. Abra index.html em navegador atualizado.
+3. Clique em Cadastrar empresa e crie o primeiro acesso.
+4. Entre com o e-mail e senha cadastrados.
+
+Módulos: Dashboard, Lançamentos, Despesas, Reserva de emergência, Fluxo de caixa, Contabilidade e notas fiscais, Projeções e riscos, Simulador, Saldos e distribuição, Cadastro da empresa, Configurações e Auditoria.
+
+Nota fiscal:
+A área permite registrar documentos de produto ou serviço, selecionar Entrada/Compra ou Saída/Venda, preencher os dados comerciais e baixar um espelho PDF com aparência inspirada no DANFE. O PDF é explicitamente marcado SEM VALIDADE FISCAL. Não é uma NF-e/NFS-e autorizada. Emissão fiscal oficial depende de integração com provedor autorizado, certificado digital e autorização da SEFAZ ou prefeitura.
+
+Limitação técnica:
+Este é um protótipo local. Cadastros, senhas e dados ficam no localStorage do navegador e não são sincronizados com servidor. Para uso real com vários clientes, autenticação segura e dados isolados em nuvem, é necessário backend, banco de dados, controle de acesso e proteção adequada de credenciais. Não use senhas reais ou dados sensíveis nesta demonstração.
+
+
+CHATBOT ANALÍTICO NBF
+O botão flutuante no canto inferior direito abre o Assistente NBF. Ele conversa em linguagem simples e analisa os lançamentos da empresa conectada para apresentar receitas, despesas, resultado, classificação gerencial (déficit, superávit ou equilíbrio), margem simplificada, despesas por categoria e valores previstos.
+O chatbot desta demonstração é baseado em regras e nos dados locais do navegador; não é um modelo de IA conectado à internet. Não inventa indicadores quando não há dados. A classificação é gerencial e não substitui demonstrações contábeis completas nem orientação profissional.
